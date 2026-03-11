@@ -5,5 +5,6 @@ const auth = require('../middleware/auth');
 
 router.get('/', auth, getCart);
 router.post('/', auth, addToCart);
+router.delete('/:id', auth, require('../controllers/cartController').removeFromCart);
 
 module.exports = router;

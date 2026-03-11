@@ -2,16 +2,17 @@ import React from 'react';
 
 const Footer = () => {
     return (
-        <footer className="footer">
+        <footer style={{
+            background: 'white', 
+            borderTop: '1px solid #e5e7eb', 
+            padding: '2rem 0', 
+            marginTop: '4rem',
+            textAlign: 'center',
+            color: '#9ca3af',
+            fontSize: '0.9rem'
+        }}>
             <div className="container">
-                <div className="footer-content">
-                    <p>&copy; 2024 Shop-Ez. All rights reserved.</p>
-                    <div className="footer-links">
-                        <a href="#">About</a>
-                        <a href="#">Privacy</a>
-                        <a href="#">Contact</a>
-                    </div>
-                </div>
+                © 2026 ShopEZ E-commerce. All rights reserved.
             </div>
         </footer>
     );

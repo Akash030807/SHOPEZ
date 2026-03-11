@@ -16,10 +16,9 @@ import Register from './pages/Register';
 function App() {
   return (
     <Router>
-      <CartProvider>
         <div className="app">
           <Navbar />
-          <main className="container py-8">
+          <main>
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/products" element={<ProductList />} />
@@ -34,7 +33,6 @@ function App() {
           </main>
           <Footer />
         </div>
-      </CartProvider>
     </Router>
   );
 }
